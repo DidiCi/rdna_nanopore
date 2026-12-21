@@ -1,0 +1,2 @@
+sample,strain,pulse_duration,pulse_conc,chase_conc,notes
+<SAMPLE_NAME>,human,4min+2hours,100uM,1000UM,<...>
